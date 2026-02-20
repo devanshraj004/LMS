@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback – AKIT College</title>
+    <link rel="stylesheet" href="feedback.css">
+</head>
+
+<body>
+
+<!-- TOP NAV BAR -->
+<nav class="navbar">
+    <a href="home.html" class="home-btn">← Back to Home</a>
+</nav>
+
+<!-- MAIN FEEDBACK SECTION -->
+<section class="feedback-section">
+    <div class="feedback-box">
+
+        <h1>💬 Feedback Form</h1>
+        <p class="subtitle">We value your feedback. Help us improve!</p>
+
+        <!-- Rating Stars -->
+        <div class="rating">
+            <span class="star" data-rate="1">★</span>
+            <span class="star" data-rate="2">★</span>
+            <span class="star" data-rate="3">★</span>
+            <span class="star" data-rate="4">★</span>
+            <span class="star" data-rate="5">★</span>
+        </div>
+
+        <form id="feedbackForm">
+
+            <div class="input-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="Enter your name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Your Email</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Branch</label>
+                <select required>
+                    <option value="">Select Branch</option>
+                    <option>CSE</option>
+                    <option>AIML</option>
+                    <option>BCA</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                    <option>Robotics</option>
+                    <option>Other</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Your Feedback</label>
+                <textarea rows="4" placeholder="Write your feedback here..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Feedback</button>
+
+        </form>
+
+        <p class="thank-message" id="thankMessage">Thank you for your feedback! 😊</p>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Dr. APJ Abdul Kalam Institute of Technology, Tanakpur</p>
+</footer>
+
+<script>
+    // ⭐ Star Rating
+    const stars = document.querySelectorAll(".star");
+    let rating = 0;
+
+    stars.forEach(star => {
+        star.addEventListener("click", () => {
+            rating = star.dataset.rate;
+            stars.forEach(s => s.classList.remove("active"));
+            for (let i = 0; i < rating; i++) stars[i].classList.add("active");
+        });
+    });
+
+    // Form Submit Message
+    document.getElementById("feedbackForm").addEventListener("submit", function(e){
+        e.preventDefault();
+        document.getElementById("thankMessage").style.display = "block";
+        this.reset();
+        stars.forEach(s => s.classList.remove("active"));
+    });
+</script>
+
+</body>
+</html>

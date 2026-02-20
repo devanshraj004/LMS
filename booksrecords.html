@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Records</title>
+
+    <link rel="stylesheet" href="booksrecords.css">
+</head>
+
+<body>
+
+    <div class="container">
+        
+        <h2>Saved Book Records</h2>
+
+        <!-- 🔍 SEARCH + FILTER BAR -->
+        <div class="search-container">
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by Title or Name...">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <select id="yearFilter">
+                <option value="">Year</option>
+                <option value="1">1st</option>
+                <option value="2">2nd</option>
+                <option value="3">3rd</option>
+                <option value="4">4th</option>
+            </select>
+
+            <select id="branchFilter">
+                <option value="">Branch</option>
+                <option value="CSE">CSE</option>
+                <option value="AIML">AIML</option>
+                <option value="ME">Mechanical</option>
+                <option value="CE">Civil</option>
+                <option value="RBT">Robotics</option>
+                <option value="BCA">BCA</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button class="search-btn" onclick="applySearch()">Search</button>
+            <button class="reset-btn" onclick="resetFilters()">Reset</button>
+
+        </div>
+
+        <!-- TABLE -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Book Title</th>
+                    <th>Year</th>
+                    <th>Name</th>
+                    <th>Branch</th>
+                    <th>Publication</th>
+                    <th>ISBN</th>
+                    <th>Qty</th>
+                    <th>Remove</th>
+                    <th>Delete</th>
+                </tr>
+            </thead>
+            <tbody id="record-table"></tbody>
+        </table>
+
+        <div class="btn-box">
+            <a href="addbook.html" class="btn">Add New Book</a>
+            <a href="home.html" class="btn">Home</a>
+        </div>
+    </div>
+
+   <script>
+
+    // Read values from URL
+    const q = new URLSearchParams(window.location.search);
+
+    const newRecord = {
+        title: q.get("title"),
+        year: q.get("year"),
+        name: q.get("name"),
+        branch: q.get("branch"),
+        publication: q.get("publication"),
+        isbn: q.get("isbn"),
+        qty: Number(q.get("qty"))
+    };
+
+    // Load old records
+    let records = JSON.parse(localStorage.getItem("bookRecords")) || [];
+
+    // Add new record if submitted
+    if (newRecord.title) {
+        records.push(newRecord);
+        localStorage.setItem("bookRecords", JSON.stringify(records));
+    }
+
+    // Load Table
+    function loadTable(filtered = records) {
+        const table = document.getElementById("record-table");
+        table.innerHTML = "";
+
+        filtered.forEach((rec, index) => {
+            table.innerHTML += `
+                <tr>
+                    <td>${rec.title}</td>
+                    <td>${rec.year}</td>
+                    <td>${rec.name}</td>
+                    <td>${rec.branch}</td>
+                    <td>${rec.publication}</td>
+                    <td>${rec.isbn}</td>
+                    <td>${rec.qty}</td>
+                    <td><button onclick="removeQty(${index})">-</button></td>
+                    <td><span onclick="deleteRecord(${index})">🗑️</span></td>
+                </tr>
+            `;
+        });
+    }
+
+    // Delete record
+    function deleteRecord(i) {
+        records.splice(i, 1);
+        localStorage.setItem("bookRecords", JSON.stringify(records));
+        loadTable();
+    }
+
+    // Decrease quantity
+    function removeQty(i) {
+        if (records[i].qty > 0) {
+            records[i].qty--;
+        }
+        localStorage.setItem("bookRecords", JSON.stringify(records));
+        loadTable();
+    }
+
+    // Updated Search + Filters (fully working)
+    function applySearch() {
+        const text = document.getElementById("searchInput").value.toLowerCase();
+        const year = document.getElementById("yearFilter").value;
+        const branch = document.getElementById("branchFilter").value.toLowerCase();
+
+        const filtered = records.filter(rec => {
+
+            const titleMatch = rec.title.toLowerCase().includes(text);
+            const nameMatch = rec.name.toLowerCase().includes(text);
+            const yearTextMatch = rec.year.toString().toLowerCase().includes(text);
+
+            const yearFilterMatch = (year === "" || rec.year.startsWith(year));
+            const branchFilterMatch = (branch === "" || rec.branch.toLowerCase() === branch);
+
+            return (titleMatch || nameMatch || yearTextMatch) &&
+                   yearFilterMatch &&
+                   branchFilterMatch;
+        });
+
+        loadTable(filtered);
+    }
+
+    // Reset fields
+    function resetFilters() {
+        document.getElementById("searchInput").value = "";
+        document.getElementById("yearFilter").value = "";
+        document.getElementById("branchFilter").value = "";
+        loadTable();
+    }
+
+    // First load
+    loadTable();
+
+</script>
+
+
+</body>
+</html>

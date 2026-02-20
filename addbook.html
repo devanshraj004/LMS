@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Book</title>
+    <link rel="stylesheet" href="home.html">
+    <link rel="stylesheet" href="addbook.css">
+    <link rel="stylesheet" href="booksrecords.html">
+</head>
+<body>
+
+    <div class="add-book-container">
+        <h2>Add New Book</h2>
+
+        <form action ="booksrecords.html" method="get">
+
+            <label>Book Title</label>
+            <input type="text" placeholder="Enter book title" name="title" required>
+            <label>Year </label>
+           
+            <input type="number" placeholder="Enter year" name="year" required>
+            <label>Name</label>
+            <input type="text" placeholder="Enter person name" name="name" required>
+            <label>Branch</label>
+            <input type="text" placeholder="Enter branch" name="branch" required>
+            
+            <label>Publication</label>
+            <input type="text" placeholder="Enter publication" name="publication" required>
+
+            <label>Book ID / ISBN</label>
+            <input type="text" placeholder="Enter book ID or ISBN" name="isbn" required>
+
+            <label>Quantity</label>
+            <input type="number" placeholder="Enter quantity" name="qty" required>
+
+            <button type="submit">Add Book</button>
+            <button type ="reset">Reset</button>
+            <button><a href="home.html">Home</a> </button>
+
+        </form>

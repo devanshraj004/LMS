@@ -1,0 +1,124 @@
+/* General */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+}
+
+/* HERO SECTION */
+.contact-hero {
+    position: relative;
+    height: 300px;
+    background: url('https://i.postimg.cc/YS7j8FVG/collegebanner.jpg') center/cover no-repeat;
+}
+
+.overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 61, 98, 0.6);
+    position: absolute;
+}
+
+.hero-text {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    text-align: center;
+}
+
+.hero-text h1 {
+    font-size: 40px;
+    margin: 0;
+}
+
+/* CONTACT INFO */
+.contact-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card h3 {
+    color: #0a3d62;
+}
+
+/* FORM SECTION */
+.form-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.form-section h2 {
+    color: #0a3d62;
+    font-size: 28px;
+}
+
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.contact-form button {
+    background: #0a3d62;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #07405c;
+}
+
+/* MAP SECTION */
+.map-section {
+    padding: 20px;
+    text-align: center;
+}
+
+.map-section h2 {
+    color: #0a3d62;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #0a3d62;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 30px;
+}

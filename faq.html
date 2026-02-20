@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ – AKIT College</title>
+    <link rel="stylesheet" href="faq.css">
+</head>
+
+<body>
+
+<!-- Top Bar -->
+<nav class="navbar">
+    <a href="home.html" class="home-btn">← Back to Home</a>
+</nav>
+
+<section class="faq-section">
+    <h1>Frequently Asked Questions (FAQ)</h1>
+    <p class="intro">Find answers to the most commonly asked questions about AKIT College.</p>
+
+    <!-- FAQ CONTAINER -->
+    <div class="faq-container">
+
+        <div class="faq">
+            <div class="question">📌 What courses are offered by AKIT College?</div>
+            <div class="answer">
+                AKIT offers diploma and engineering programs in Computer Science, Mechanical, Electrical, Civil, and more.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div class="question">📌 How can I apply for admission?</div>
+            <div class="answer">
+                Visit our Admission Portal or contact the college office. Fill out the online form and upload the required documents.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div class="question">📌 Does the college provide hostel facilities?</div>
+            <div class="answer">
+                Yes, the college offers separate hostel facilities for  girls with all essential amenities.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div class="question">📌 Is Wi-Fi available on campus?</div>
+            <div class="answer">
+                Yes, the campus is fully Wi-Fi enabled for all students and staff.
+            </div>
+        </div>
+
+        <div class="faq">
+            <div class="question">📌 How can I contact the college?</div>
+            <div class="answer">
+                Email us at: support@akitcollege.edu.in or visit the Contact Page for phone numbers and address.
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Additional Links -->
+    <div class="links">
+        <h2>📎 Additional Help Links</h2>
+        <ul>
+            <li><a href="help.html">Help & Support</a></li>
+            <li><a href="contact.html">Contact Page</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="settings.html">Settings Page</a></li>
+            <li><a href="profile.html">Profile Page</a></li>
+        </ul>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2025 Dr. APJ Abdul Kalam Institute of Technology, Tanakpur</p>
+</footer>
+
+<script>
+    // FAQ Toggle Script
+    document.querySelectorAll(".question").forEach(q => {
+        q.addEventListener("click", () => {
+            q.nextElementSibling.classList.toggle("show");
+        });
+    });
+</script>
+
+</body>
+</html>

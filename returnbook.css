@@ -1,0 +1,126 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: url('librarybg.jpg') no-repeat center center/cover;
+    backdrop-filter: blur(3px);
+    min-height: 100vh;
+}
+
+/* NAVIGATION BAR */
+.navbar{
+    background: rgba(0, 0, 0, 0.75);
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.navbar h2{
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.nav-links .btn{
+    text-decoration: none;
+    padding: 10px 18px;
+    margin-left: 15px;
+    background: #ffb300;
+    border-radius: 6px;
+    color: #000;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links .btn:hover{
+    background: #ff9900;
+}
+
+/* MAIN CONTAINER */
+.container{
+    width: 90%;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #003c7e;
+    font-size: 28px;
+}
+
+/* FORM DESIGN */
+form label{
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+}
+
+form input{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1.5px solid #444;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus{
+    border-color: #0066cc;
+}
+
+.submit-btn{
+    width: 100%;
+    padding: 12px;
+    font-size: 18px;
+    background: #0066cc;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover{
+    background: #004f99;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px){
+    .navbar{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links{
+        margin-top: 10px;
+    }
+
+    .nav-links .btn{
+        margin: 5px;
+    }
+}

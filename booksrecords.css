@@ -1,0 +1,162 @@
+/* GENERAL PAGE SETTINGS */
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    margin: 0;
+    padding: 0;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* SEARCH BAR AREA */
+.search-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+/* Search input box */
+.search-box {
+    position: relative;
+    width: 260px;
+}
+
+.search-box input {
+    width: 225px;
+    padding: 10px 30px 10px 12px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 2px solid #807e7e;
+}
+
+.search-icon {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    font-size: 18px;
+}
+
+/* FILTER DROPDOWNS */
+.search-container select {
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 2px solid #777;
+    background: white;
+}
+
+/* SEARCH + RESET BUTTONS */
+.search-btn, .reset-btn {
+    padding: 10px 18px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-btn {
+    background: #007bff;
+    color: white;
+}
+
+.reset-btn {
+    background: #555;
+    color: white;
+}
+
+/* TABLE DESIGN */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #007bff;
+    color: white;
+}
+
+/* DELETE ICON */
+.delete-btn {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* QUANTITY REMOVE BUTTON */
+.qty-btn {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 12px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.qty-btn:hover {
+    background: darkred;
+}
+
+/* ADD + HOME BUTTONS */
+.btn-box {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn {
+    text-decoration: none;
+    background: #28a745;
+    padding: 10px 20px;
+    color: white;
+    border-radius: 6px;
+    margin: 0 10px;
+    display: inline-block;
+}
+
+.btn:hover {
+    background: #1e7e34;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .search-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    select {
+        width: 100%;
+    }
+
+    .search-btn, .reset-btn {
+        width: 100%;
+    }
+}

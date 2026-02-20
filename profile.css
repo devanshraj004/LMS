@@ -1,0 +1,234 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f7f7;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+    position: relative;
+    height: 50vh;
+    background: url("https://ittanakpur.ac.in/wp-content/uploads/2024/10/1-1.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero .overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero-text {
+    position: relative;
+    z-index: 5;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+}
+
+/* ---------------- ABOUT SECTION ---------------- */
+.about {
+    text-align: center;
+    padding: 50px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.about h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #004aad;
+}
+
+.about p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* ---------------- STATS SECTION ---------------- */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    background: #ffffff;
+}
+
+.stat-card {
+    background: #004aad;
+    color: white;
+    width: 200px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    background: #003580;
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+/* ---------------- MISSION - VISION ---------------- */
+.mission-vision {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.mission-vision .box {
+    background: white;
+    padding: 25px;
+    width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: .3s;
+}
+
+.mission-vision .box:hover {
+    transform: translateY(-5px);
+}
+
+.mission-vision h2 {
+    color: #004aad;
+    margin-bottom: 10px;
+}
+
+/* ---------------- PRINCIPAL MESSAGE ---------------- */
+.principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+    background: #fff;
+}
+
+.principal img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+.principal .text {
+    max-width: 550px;
+}
+
+.principal .text h2 {
+    font-size: 2rem;
+    color: #004aad;
+    margin-bottom: 10px;
+}
+
+.principal .text p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+/* ---------------- FACILITIES ---------------- */
+.facilities {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.facilities h2 {
+    color: #004aad;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.facility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 10px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.facility-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    transition: .3s;
+}
+
+.facility-card:hover {
+    background: #004aad;
+    color: #fff;
+    transform: translateY(-5px);
+}
+
+/* ---------------- FOOTER ---------------- */
+footer {
+    background: #004aad;
+    padding: 18px;
+    text-align: center;
+    color: white;
+    margin-top: 30px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 768px) {
+    .hero-text h1 {
+        font-size: 1.9rem;
+    }
+
+    .stat-card {
+        width: 45%;
+    }
+
+    .principal {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .stat-card {
+        width: 90%;
+    }
+
+    .hero {
+        height: 40vh;
+    }
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+}

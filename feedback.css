@@ -1,0 +1,132 @@
+/* NAVBAR */
+.navbar {
+    background: #002147;
+    padding: 12px 20px;
+}
+
+.home-btn {
+    color: white;
+    text-decoration: none;
+    background: #0056b3;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: white;
+    color: #002147;
+}
+
+/* FEEDBACK AREA */
+.feedback-section {
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.feedback-box {
+    width: 100%;
+    max-width: 550px;
+    background: #f6f9ff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.feedback-box h1 {
+    text-align: center;
+    color: #002147;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* RATING */
+.rating {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.star {
+    font-size: 32px;
+    color: #ccc;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.star.active,
+.star:hover {
+    color: #ffb400;
+    transform: scale(1.2);
+}
+
+/* INPUT FIELDS */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: #002147;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #bbb;
+    font-size: 16px;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #002147;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 18px;
+    border: none;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: #0056b3;
+}
+
+/* THANK MESSAGE */
+.thank-message {
+    margin-top: 20px;
+    text-align: center;
+    color: green;
+    font-size: 18px;
+    display: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: #002147;
+    padding: 15px;
+    margin-top: 40px;
+    color: white;
+}
+
+@media (max-width: 500px) {
+    .feedback-box {
+        padding: 20px;
+    }
+
+    .star {
+        font-size: 26px;
+    }
+}
